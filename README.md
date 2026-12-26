@@ -115,3 +115,7 @@ Run **`Main_Medallion_Pipeline`** — it executes Bronze, then Silver, then Gold
 - Rejected rows are written to files for manual review. A production version would store them in a quarantine table with the rejection reason and timestamp, so they can be fixed and replayed into the pipeline with tracking.
 - Table creation is provided as example DDL; a migration tool would manage schema changes in a production setting.
 - No scheduling, alerting, or CI is included; orchestration is the Talend main job only.
+
+## License
+
+Copyright (c) 2026 Abdelrhman Ashraf Mohamad. All rights reserved. This is a portfolio showcase for review and evaluation only — no permission to use, copy, modify, or distribute without prior written permission. See [LICENSE](LICENSE).
