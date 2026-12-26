@@ -112,6 +112,6 @@ Run **`Main_Medallion_Pipeline`** — it executes Bronze, then Silver, then Gold
 ## Limitations and future improvements
 
 - The FakerAPI enrichment depends on an external service; a local reference file would make runs fully offline and reproducible.
-- Reject handling writes files rather than a governed quarantine table with replay tooling.
+- Rejected rows are written to files for manual review. A production version would store them in a quarantine table with the rejection reason and timestamp, so they can be fixed and replayed into the pipeline with tracking.
 - Table creation is provided as example DDL; a migration tool would manage schema changes in a production setting.
 - No scheduling, alerting, or CI is included; orchestration is the Talend main job only.
