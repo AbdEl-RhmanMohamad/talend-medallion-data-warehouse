@@ -1,0 +1,501 @@
+customer_id,customer_segment,region
+C0001,Consumer,North America
+C0002,SMB,Europe
+C0003,Enterprise,Europe
+C0004,Consumer,North America
+C0005,Government,Asia Pacific
+C0006,Consumer,North America
+C0007,Consumer,Europe
+C0008,Enterprise,North America
+C0009,Government,Europe
+C0010,Government,Asia Pacific
+C0011,Enterprise,Asia Pacific
+C0012,Government,MENA
+C0013,Consumer,Europe
+C0014,Education,MENA
+C0015,SMB,Europe
+C0016,Enterprise,MENA
+C0017,Consumer,North America
+C0018,Education,North America
+C0019,SMB,MENA
+C0020,Government,MENA
+C0021,Consumer,Asia Pacific
+C0022,Government,North America
+C0023,Education,North America
+C0024,Government,MENA
+C0025,Government,MENA
+C0026,Government,Europe
+C0027,Consumer,North America
+C0028,Enterprise,MENA
+C0029,Consumer,Europe
+C0030,Consumer,Asia Pacific
+C0031,SMB,Asia Pacific
+C0032,SMB,Europe
+C0033,SMB,MENA
+C0034,Enterprise,MENA
+C0035,Consumer,Europe
+C0036,Government,Europe
+C0037,Enterprise,Asia Pacific
+C0038,Education,MENA
+C0039,Government,Europe
+C0040,SMB,North America
+C0041,Enterprise,North America
+C0042,SMB,Asia Pacific
+C0043,SMB,North America
+C0044,Enterprise,MENA
+C0045,Enterprise,Asia Pacific
+C0046,Education,Asia Pacific
+C0047,Enterprise,MENA
+C0048,Enterprise,Europe
+C0049,Government,MENA
+C0050,Government,Asia Pacific
+C0051,Government,Asia Pacific
+C0052,SMB,Europe
+C0053,Enterprise,Asia Pacific
+C0054,Consumer,North America
+C0055,Consumer,Europe
+C0056,Enterprise,Asia Pacific
+C0057,Government,North America
+C0058,Education,Asia Pacific
+C0059,Government,Asia Pacific
+C0060,Government,MENA
+C0061,Government,North America
+C0062,Consumer,MENA
+C0063,SMB,North America
+C0064,SMB,Asia Pacific
+C0065,Enterprise,Asia Pacific
+C0066,Consumer,MENA
+C0067,Government,Europe
+C0068,Government,North America
+C0069,SMB,Europe
+C0070,Enterprise,MENA
+C0071,Enterprise,North America
+C0072,Government,MENA
+C0073,Education,North America
+C0074,Consumer,MENA
+C0075,SMB,Europe
+C0076,Consumer,Europe
+C0077,Government,North America
+C0078,Consumer,Asia Pacific
+C0079,Consumer,Europe
+C0080,Enterprise,Asia Pacific
+C0081,Government,Europe
+C0082,SMB,Asia Pacific
+C0083,Enterprise,Europe
+C0084,SMB,Asia Pacific
+C0085,SMB,Asia Pacific
+C0086,Government,Asia Pacific
+C0087,Consumer,Europe
+C0088,Enterprise,North America
+C0089,SMB,North America
+C0090,Government,Europe
+C0091,Government,Europe
+C0092,Consumer,North America
+C0093,Consumer,Europe
+C0094,Consumer,North America
+C0095,SMB,North America
+C0096,Government,Europe
+C0097,SMB,Asia Pacific
+C0098,Enterprise,Europe
+C0099,Government,Asia Pacific
+C0100,Enterprise,Asia Pacific
+C0101,Education,Europe
+C0102,Consumer,North America
+C0103,Education,MENA
+C0104,Education,Asia Pacific
+C0105,Education,North America
+C0106,Consumer,North America
+C0107,Education,MENA
+C0108,Consumer,Europe
+C0109,Enterprise,Europe
+C0110,Government,Asia Pacific
+C0111,Enterprise,Asia Pacific
+C0112,Enterprise,MENA
+C0113,Education,Europe
+C0114,Consumer,Asia Pacific
+C0115,Government,North America
+C0116,Consumer,North America
+C0117,Consumer,Europe
+C0118,Enterprise,Asia Pacific
+C0119,Education,Asia Pacific
+C0120,Enterprise,Asia Pacific
+C0121,Consumer,Europe
+C0122,Education,North America
+C0123,Education,MENA
+C0124,Education,MENA
+C0125,Education,Asia Pacific
+C0126,Enterprise,Europe
+C0127,SMB,Europe
+C0128,Consumer,North America
+C0129,SMB,North America
+C0130,Consumer,Asia Pacific
+C0131,Government,Europe
+C0132,Consumer,North America
+C0133,Enterprise,North America
+C0134,Government,North America
+C0135,Enterprise,Asia Pacific
+C0136,Consumer,Europe
+C0137,Government,North America
+C0138,Government,North America
+C0139,Education,MENA
+C0140,SMB,Europe
+C0141,SMB,Europe
+C0142,SMB,Asia Pacific
+C0143,Enterprise,MENA
+C0144,Education,MENA
+C0145,Consumer,North America
+C0146,Education,North America
+C0147,Consumer,Europe
+C0148,Government,MENA
+C0149,Enterprise,MENA
+C0150,Consumer,Europe
+C0151,SMB,MENA
+C0152,Enterprise,Asia Pacific
+C0153,Government,MENA
+C0154,Government,North America
+C0155,Government,MENA
+C0156,Consumer,Europe
+C0157,SMB,North America
+C0158,Consumer,Europe
+C0159,SMB,MENA
+C0160,Government,Europe
+C0161,SMB,Europe
+C0162,SMB,Asia Pacific
+C0163,SMB,North America
+C0164,Consumer,Asia Pacific
+C0165,SMB,North America
+C0166,Consumer,MENA
+C0167,Enterprise,MENA
+C0168,Enterprise,Asia Pacific
+C0169,Government,Asia Pacific
+C0170,Government,North America
+C0171,Consumer,North America
+C0172,Enterprise,North America
+C0173,SMB,Europe
+C0174,Education,Europe
+C0175,Consumer,MENA
+C0176,SMB,North America
+C0177,SMB,Europe
+C0178,Enterprise,North America
+C0179,SMB,Asia Pacific
+C0180,Government,Europe
+C0181,Enterprise,Europe
+C0182,Enterprise,Asia Pacific
+C0183,Consumer,Europe
+C0184,SMB,Asia Pacific
+C0185,Enterprise,MENA
+C0186,Enterprise,North America
+C0187,Education,North America
+C0188,Education,Europe
+C0189,Enterprise,Asia Pacific
+C0190,SMB,MENA
+C0191,Enterprise,Europe
+C0192,Consumer,Europe
+C0193,Education,MENA
+C0194,SMB,North America
+C0195,SMB,MENA
+C0196,Government,Asia Pacific
+C0197,Government,MENA
+C0198,Consumer,North America
+C0199,SMB,Europe
+C0200,Government,MENA
+C0201,Consumer,North America
+C0202,Government,Asia Pacific
+C0203,SMB,MENA
+C0204,Education,North America
+C0205,Education,Europe
+C0206,SMB,North America
+C0207,Education,North America
+C0208,Government,Europe
+C0209,SMB,Asia Pacific
+C0210,Consumer,MENA
+C0211,Government,MENA
+C0212,Consumer,MENA
+C0213,Government,MENA
+C0214,Education,MENA
+C0215,Education,MENA
+C0216,Government,Europe
+C0217,Enterprise,Asia Pacific
+C0218,Education,Europe
+C0219,Government,MENA
+C0220,Education,North America
+C0221,SMB,MENA
+C0222,Enterprise,Asia Pacific
+C0223,Government,MENA
+C0224,Education,Asia Pacific
+C0225,Education,Europe
+C0226,Government,Asia Pacific
+C0227,Enterprise,North America
+C0228,SMB,MENA
+C0229,Consumer,Europe
+C0230,SMB,Europe
+C0231,Enterprise,Europe
+C0232,Consumer,North America
+C0233,Enterprise,Asia Pacific
+C0234,Government,North America
+C0235,Education,Asia Pacific
+C0236,Government,Europe
+C0237,Education,Asia Pacific
+C0238,Education,Europe
+C0239,Enterprise,North America
+C0240,Consumer,Asia Pacific
+C0241,Enterprise,Europe
+C0242,Government,Asia Pacific
+C0243,Consumer,Europe
+C0244,Consumer,Asia Pacific
+C0245,Enterprise,Asia Pacific
+C0246,Government,MENA
+C0247,Education,Asia Pacific
+C0248,Government,Asia Pacific
+C0249,Enterprise,Asia Pacific
+C0250,Education,MENA
+C0251,Enterprise,MENA
+C0252,Government,Asia Pacific
+C0253,Enterprise,MENA
+C0254,Education,North America
+C0255,SMB,Europe
+C0256,SMB,MENA
+C0257,SMB,North America
+C0258,Enterprise,Europe
+C0259,Enterprise,Asia Pacific
+C0260,Enterprise,Europe
+C0261,Consumer,Asia Pacific
+C0262,Education,MENA
+C0263,Government,Asia Pacific
+C0264,Education,North America
+C0265,Enterprise,Asia Pacific
+C0266,Education,North America
+C0267,Government,Asia Pacific
+C0268,Education,North America
+C0269,SMB,MENA
+C0270,Education,Asia Pacific
+C0271,Government,Europe
+C0272,Education,Europe
+C0273,SMB,Asia Pacific
+C0274,Education,North America
+C0275,Education,MENA
+C0276,Education,Europe
+C0277,Education,Europe
+C0278,Government,North America
+C0279,Education,North America
+C0280,Consumer,Asia Pacific
+C0281,Enterprise,Asia Pacific
+C0282,Enterprise,North America
+C0283,SMB,Asia Pacific
+C0284,SMB,Europe
+C0285,Education,MENA
+C0286,SMB,Asia Pacific
+C0287,SMB,Asia Pacific
+C0288,SMB,North America
+C0289,Education,North America
+C0290,Government,North America
+C0291,SMB,Europe
+C0292,Consumer,North America
+C0293,Consumer,Europe
+C0294,Enterprise,North America
+C0295,Government,Europe
+C0296,Enterprise,Europe
+C0297,Education,North America
+C0298,Government,Europe
+C0299,Education,MENA
+C0300,SMB,Europe
+C0301,Government,North America
+C0302,Enterprise,MENA
+C0303,Consumer,North America
+C0304,SMB,Asia Pacific
+C0305,Education,Europe
+C0306,Consumer,Europe
+C0307,Consumer,MENA
+C0308,Government,North America
+C0309,Government,North America
+C0310,SMB,Asia Pacific
+C0311,SMB,North America
+C0312,Government,MENA
+C0313,Consumer,Asia Pacific
+C0314,Education,North America
+C0315,Education,MENA
+C0316,Education,Europe
+C0317,Education,Europe
+C0318,Government,MENA
+C0319,Government,Asia Pacific
+C0320,Education,Asia Pacific
+C0321,Government,MENA
+C0322,SMB,Europe
+C0323,Consumer,MENA
+C0324,Education,Europe
+C0325,Education,Asia Pacific
+C0326,SMB,North America
+C0327,Education,MENA
+C0328,Enterprise,Asia Pacific
+C0329,Enterprise,MENA
+C0330,SMB,MENA
+C0331,SMB,MENA
+C0332,Government,North America
+C0333,Government,Europe
+C0334,Consumer,Europe
+C0335,Education,Asia Pacific
+C0336,Government,Europe
+C0337,Education,Asia Pacific
+C0338,Education,North America
+C0339,Consumer,MENA
+C0340,Enterprise,Asia Pacific
+C0341,Enterprise,MENA
+C0342,Government,MENA
+C0343,Education,MENA
+C0344,Education,MENA
+C0345,SMB,Asia Pacific
+C0346,SMB,MENA
+C0347,SMB,Europe
+C0348,Consumer,Europe
+C0349,SMB,North America
+C0350,Government,Europe
+C0351,Enterprise,Europe
+C0352,Education,MENA
+C0353,Government,MENA
+C0354,Consumer,Europe
+C0355,SMB,Europe
+C0356,SMB,Europe
+C0357,SMB,North America
+C0358,Government,Europe
+C0359,SMB,North America
+C0360,Consumer,MENA
+C0361,Enterprise,Asia Pacific
+C0362,Consumer,North America
+C0363,Government,MENA
+C0364,Education,Asia Pacific
+C0365,Education,MENA
+C0366,Enterprise,North America
+C0367,SMB,Asia Pacific
+C0368,Consumer,North America
+C0369,Education,Asia Pacific
+C0370,Consumer,North America
+C0371,Enterprise,Europe
+C0372,Government,MENA
+C0373,Consumer,Europe
+C0374,Consumer,Asia Pacific
+C0375,Government,Europe
+C0376,Government,Asia Pacific
+C0377,Education,Asia Pacific
+C0378,SMB,Asia Pacific
+C0379,SMB,North America
+C0380,Government,North America
+C0381,Enterprise,Europe
+C0382,SMB,North America
+C0383,Enterprise,Europe
+C0384,Enterprise,North America
+C0385,Enterprise,North America
+C0386,Education,Asia Pacific
+C0387,Government,Asia Pacific
+C0388,SMB,North America
+C0389,Enterprise,MENA
+C0390,SMB,Asia Pacific
+C0391,Consumer,Europe
+C0392,SMB,Europe
+C0393,Education,North America
+C0394,Government,Europe
+C0395,Enterprise,MENA
+C0396,Enterprise,North America
+C0397,Consumer,Europe
+C0398,SMB,MENA
+C0399,Education,North America
+C0400,Education,MENA
+C0401,Education,MENA
+C0402,Government,Asia Pacific
+C0403,Education,North America
+C0404,Government,North America
+C0405,Education,MENA
+C0406,Government,MENA
+C0407,Consumer,North America
+C0408,Enterprise,North America
+C0409,SMB,North America
+C0410,Enterprise,Asia Pacific
+C0411,Government,Asia Pacific
+C0412,SMB,Europe
+C0413,Government,Asia Pacific
+C0414,Education,North America
+C0415,Education,MENA
+C0416,Education,MENA
+C0417,SMB,North America
+C0418,Enterprise,MENA
+C0419,Education,Asia Pacific
+C0420,SMB,Asia Pacific
+C0421,Government,North America
+C0422,Education,North America
+C0423,SMB,MENA
+C0424,SMB,North America
+C0425,Education,North America
+C0426,Government,Asia Pacific
+C0427,Education,North America
+C0428,Enterprise,MENA
+C0429,Government,Asia Pacific
+C0430,Education,North America
+C0431,Enterprise,MENA
+C0432,Government,Europe
+C0433,SMB,Asia Pacific
+C0434,Education,North America
+C0435,Consumer,Europe
+C0436,Enterprise,MENA
+C0437,Government,North America
+C0438,Government,Asia Pacific
+C0439,Consumer,Europe
+C0440,Consumer,Asia Pacific
+C0441,Consumer,Europe
+C0442,Education,MENA
+C0443,Government,MENA
+C0444,Education,Asia Pacific
+C0445,Education,Europe
+C0446,Education,Europe
+C0447,Education,Europe
+C0448,Government,Europe
+C0449,Consumer,MENA
+C0450,Education,MENA
+C0451,Government,MENA
+C0452,Consumer,MENA
+C0453,SMB,Asia Pacific
+C0454,Enterprise,Asia Pacific
+C0455,Government,Asia Pacific
+C0456,SMB,MENA
+C0457,Government,Asia Pacific
+C0458,Education,MENA
+C0459,Enterprise,Europe
+C0460,Government,Asia Pacific
+C0461,Enterprise,Asia Pacific
+C0462,Consumer,MENA
+C0463,Education,Asia Pacific
+C0464,Education,Europe
+C0465,Education,North America
+C0466,Enterprise,MENA
+C0467,Consumer,Asia Pacific
+C0468,Consumer,Asia Pacific
+C0469,Consumer,Europe
+C0470,Education,Europe
+C0471,Consumer,Asia Pacific
+C0472,SMB,MENA
+C0473,Government,Asia Pacific
+C0474,Consumer,MENA
+C0475,Government,Asia Pacific
+C0476,SMB,Asia Pacific
+C0477,Government,North America
+C0478,Government,North America
+C0479,Enterprise,MENA
+C0480,Enterprise,North America
+C0481,Education,North America
+C0482,Consumer,Asia Pacific
+C0483,Enterprise,MENA
+C0484,Consumer,North America
+C0485,SMB,North America
+C0486,SMB,MENA
+C0487,SMB,Asia Pacific
+C0488,Enterprise,Europe
+C0489,Government,Asia Pacific
+C0490,Government,Europe
+C0491,Enterprise,Europe
+C0492,Consumer,Asia Pacific
+C0493,Government,Europe
+C0494,Education,Europe
+C0495,Enterprise,Asia Pacific
+C0496,SMB,Asia Pacific
+C0497,SMB,North America
+C0498,Education,MENA
+C0499,Government,Europe
+C0500,Consumer,Asia Pacific

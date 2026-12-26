@@ -1,0 +1,2 @@
+order_id,order_date,customer_id,city,product,quantity,unit_price,currency,payment_type,errorCode,errorMessage,file_name
+ORD-EXAMPLE-1,2023-01-01,C0001,Example City,Example Product,1,10.00,USD,Card,EXAMPLE,Example rejected row for illustration only,transactions_01.csv

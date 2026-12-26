@@ -1,0 +1,61 @@
+customer_id,customer_segment,region,effective_date
+C0002,Consumer,Europe,2025-03-09
+C0016,Government,MENA,2025-02-06
+C0019,Government,MENA,2025-02-26
+C0027,Consumer,North America,2025-06-15
+C0028,Government,Europe,2025-03-27
+C0029,Consumer,North America,2025-01-28
+C0029,Enterprise,North America,2025-07-21
+C0055,Education,Asia Pacific,2025-02-05
+C0055,Government,Europe,2025-08-05
+C0069,Enterprise,North America,2025-05-16
+C0090,SMB,MENA,2025-04-16
+C0105,SMB,MENA,2025-04-01
+C0112,Government,North America,2025-04-29
+C0125,Government,Europe,2025-01-24
+C0133,Education,Europe,2025-02-14
+C0135,Government,Europe,2025-04-24
+C0135,SMB,North America,2025-07-10
+C0148,Education,Asia Pacific,2025-05-07
+C0157,Education,North America,2025-04-28
+C0168,Education,MENA,2025-04-28
+C0173,Government,North America,2025-06-23
+C0173,Enterprise,North America,2025-09-30
+C0177,Education,MENA,2025-06-30
+C0177,SMB,North America,2025-11-12
+C0179,Consumer,Europe,2025-06-05
+C0179,Consumer,Asia Pacific,2025-12-09
+C0183,SMB,Europe,2025-05-13
+C0189,Education,MENA,2025-06-04
+C0192,Enterprise,Asia Pacific,2025-03-03
+C0222,Consumer,Europe,2025-05-21
+C0226,SMB,MENA,2025-02-15
+C0246,Education,Asia Pacific,2025-02-04
+C0249,Consumer,MENA,2025-05-12
+C0304,SMB,Europe,2025-03-12
+C0324,Enterprise,North America,2025-06-27
+C0334,Education,Asia Pacific,2025-05-28
+C0338,Enterprise,Europe,2025-03-19
+C0340,SMB,North America,2025-06-22
+C0344,SMB,MENA,2025-05-31
+C0347,Consumer,Asia Pacific,2025-05-23
+C0355,Consumer,Europe,2025-05-14
+C0355,Enterprise,North America,2025-09-13
+C0369,Consumer,Europe,2025-04-13
+C0369,Consumer,Europe,2025-11-26
+C0370,Consumer,Europe,2025-01-19
+C0375,Enterprise,Asia Pacific,2025-05-25
+C0385,Consumer,North America,2025-06-25
+C0386,Enterprise,Asia Pacific,2025-05-20
+C0389,Enterprise,MENA,2025-04-08
+C0409,Education,North America,2025-03-05
+C0412,Education,Asia Pacific,2025-02-17
+C0429,Government,Asia Pacific,2025-03-20
+C0438,Education,MENA,2025-03-07
+C0448,Government,MENA,2025-05-02
+C0448,SMB,Asia Pacific,2025-10-14
+C0455,Education,North America,2025-02-25
+C0473,Enterprise,Europe,2025-06-25
+C0476,Government,Europe,2025-01-16
+C0476,Enterprise,North America,2025-07-24
+C0490,Government,North America,2025-02-17

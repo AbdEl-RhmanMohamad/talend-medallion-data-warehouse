@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_rmWkEC6JEfGRfO41_sw16A" confirmationNeeded="false" hide="false" name="Default">
+  <contextParameter xmi:id="_rmWkES6JEfGRfO41_sw16A" comment="" name="db_user" prompt="db_user?" promptNeeded="false" repositoryContextId="" type="id_String" value="demo_user"/>
+  <contextParameter xmi:id="_rmWkEi6JEfGRfO41_sw16A" comment="" name="db_additional_params" prompt="db_additional_params?" promptNeeded="false" repositoryContextId="" type="id_String" value=""/>
+  <contextParameter xmi:id="_rmWkEy6JEfGRfO41_sw16A" comment="" name="db_password" prompt="db_password?" promptNeeded="false" repositoryContextId="" type="id_Password" value="CHANGE_ME"/>
+  <contextParameter xmi:id="_rmWkFC6JEfGRfO41_sw16A" comment="" name="db_name" prompt="db_name?" promptNeeded="false" repositoryContextId="" type="id_String" value="medallion_dw_demo"/>
+  <contextParameter xmi:id="_rmWkFS6JEfGRfO41_sw16A" comment="" name="db_host" prompt="db_host?" promptNeeded="false" repositoryContextId="" type="id_String" value="localhost"/>
+  <contextParameter xmi:id="_rmWkFi6JEfGRfO41_sw16A" comment="" name="db_port" prompt="db_port?" promptNeeded="false" repositoryContextId="" type="id_String" value="1433"/>
+</talendfile:ContextType>

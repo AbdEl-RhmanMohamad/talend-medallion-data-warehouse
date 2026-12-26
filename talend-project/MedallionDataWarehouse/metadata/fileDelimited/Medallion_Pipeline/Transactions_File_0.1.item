@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_EADOsCtcEfGp_83nvRb-eQ" name="Transactions_File" dataPackage="_EADOsStcEfGp_83nvRb-eQ" Server="Localhost 127.0.0.1" FilePath="data/input/transactions/transactions_01.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_EADOsStcEfGp_83nvRb-eQ" name="default" dataManager="_EADOsCtcEfGp_83nvRb-eQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_EADOsitcEfGp_83nvRb-eQ" id="_-0UwsCtbEfGp_83nvRb-eQ" label="transactions">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS4CwQEfGG2Nzpzx9IsQ" label="order_id" length="-1" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS4SwQEfGG2Nzpzx9IsQ" label="order_date" length="-1" talendType="id_Date" nullable="false" pattern="&quot;yyyy-MM-dd&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS4iwQEfGG2Nzpzx9IsQ" label="customer_id" length="-1" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS4ywQEfGG2Nzpzx9IsQ" label="city" length="-1" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS5CwQEfGG2Nzpzx9IsQ" label="product" length="-1" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS5SwQEfGG2Nzpzx9IsQ" label="quantity" length="-1" talendType="id_Integer" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS5iwQEfGG2Nzpzx9IsQ" label="unit_price" length="-1" precision="10" talendType="id_Float" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS5ywQEfGG2Nzpzx9IsQ" label="currency" length="-1" precision="3" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AHLS6CwQEfGG2Nzpzx9IsQ" label="payment_type" length="-1" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

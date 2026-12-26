@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_0LvFgC6JEfGRfO41_sw16A" name="SQLServer_Gold" id="_0Kz4cC6JEfGRfO41_sw16A" label="SQLServer_Gold" dataPackage="_WtU_YC6MEfGRfO41_sw16A" DatabaseType="Microsoft SQL Server" DriverClass="com.microsoft.sqlserver.jdbc.SQLServerDriver" URL="jdbc:sqlserver://localhost:1433;DatabaseName=medallion_dw_demo;" dbVersionString="MSSQL_PROP" Port="1433" Username="demo_user" Password="CHANGE_ME" ServerName="localhost" DatasourceName="" FileFieldName="" SID="medallion_dw_demo" SqlSynthax="" StringQuote="" NullChar="" DbmsId="id_MSSQL" ProductId="SQL_SERVER" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="gold" supportNLS="false">
+    <taggedValue xmi:id="_p7Td4CwgEfGG2Nzpzx9IsQ" tag="Is Conn Need Reload" value="true"/>
+    <taggedValue xmi:id="_p7ymECwgEfGG2Nzpzx9IsQ" tag="package filter" value=""/>
+    <taggedValue xmi:id="_p7zNICwgEfGG2Nzpzx9IsQ" tag="Status" value=""/>
+    <taggedValue xmi:id="_p7zNISwgEfGG2Nzpzx9IsQ" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_p7zNIiwgEfGG2Nzpzx9IsQ" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_p7zNIywgEfGG2Nzpzx9IsQ" tag="Description" value=""/>
+    <taggedValue xmi:id="_p7zNJCwgEfGG2Nzpzx9IsQ" tag="Author" value=""/>
+    <taggedValue xmi:id="_p7zNJSwgEfGG2Nzpzx9IsQ" tag="otherParameter"/>
+    <taggedValue xmi:id="_p9pnQCwgEfGG2Nzpzx9IsQ" tag="DB ProductName" value="Microsoft SQL Server"/>
+    <taggedValue xmi:id="_p9pnQSwgEfGG2Nzpzx9IsQ" tag="DB ProductVersion" value="17.00.1105"/>
+    <taggedValue xmi:id="_p9qOUCwgEfGG2Nzpzx9IsQ" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_p7Td4SwgEfGG2Nzpzx9IsQ" key="CONN_PARA_KEY_USERNAME" value="demo_user"/>
+    <parameters xmi:id="_0ht8kC6JEfGRfO41_sw16A" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_WtU_YC6MEfGRfO41_sw16A" name="medallion_dw_demo" dataManager="_0LvFgC6JEfGRfO41_sw16A">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_WtU_YS6MEfGRfO41_sw16A" name="Gold"/>
+  </orgomg.cwm.resource.relational:Catalog>
+</xmi:XMI>

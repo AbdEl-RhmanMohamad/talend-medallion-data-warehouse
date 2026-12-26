@@ -1,0 +1,20 @@
+# Talend Studio local files
+.metadata/
+**/.metadata/
+target/
+**/target/
+*.log
+migration.log
+recycle_bin.index
+temp/
+**/temp/
+.screenshot
+
+# Job run outputs (rejects are regenerated)
+data/output/*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

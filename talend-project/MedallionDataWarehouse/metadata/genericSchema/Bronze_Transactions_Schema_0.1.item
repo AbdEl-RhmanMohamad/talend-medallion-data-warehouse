@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_A9Dq0Cw4EfGG2Nzpzx9IsQ" comment="connectionComment" label="connectionLabel" dataPackage="_A9Dq0Sw4EfGG2Nzpzx9IsQ" mappingTypeUsed="true" mappingTypeId="id_MSSQL"/>
+  <TalendMetadata:GenericPackage xmi:id="_A9Dq0Sw4EfGG2Nzpzx9IsQ" dataManager="_A9Dq0Cw4EfGG2Nzpzx9IsQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_A9Dq0iw4EfGG2Nzpzx9IsQ" id="_Hx1F0CzeEfG6CatVVO1z0Q" label="transactions">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq0yw4EfGG2Nzpzx9IsQ" name="order_id" id="31047" label="order_id" length="11" sourceType="NVARCHAR" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq1Cw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq1Sw4EfGG2Nzpzx9IsQ" name="order_date" id="31048" label="order_date" length="10" sourceType="DATE" talendType="id_Date" nullable="false" pattern="&quot;yyyy-MM-dd&quot;">
+        <initialValue xmi:id="_A9Dq1iw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq1yw4EfGG2Nzpzx9IsQ" name="customer_id" id="31049" label="customer_id" length="10" sourceType="NVARCHAR" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq2Cw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq2Sw4EfGG2Nzpzx9IsQ" name="city" id="31050" label="city" length="50" sourceType="NVARCHAR" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq2iw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq2yw4EfGG2Nzpzx9IsQ" name="product" id="31051" label="product" length="13" sourceType="NVARCHAR" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq3Cw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq3Sw4EfGG2Nzpzx9IsQ" name="quantity" id="31052" label="quantity" length="3" sourceType="INT" talendType="id_Integer" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq3iw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq3yw4EfGG2Nzpzx9IsQ" name="unit_price" id="31053" label="unit_price" length="10" precision="10" sourceType="REAL" talendType="id_Float" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq4Cw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq4Sw4EfGG2Nzpzx9IsQ" name="currency" id="31054" label="currency" length="3" sourceType="NVARCHAR" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq4iw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_A9Dq4yw4EfGG2Nzpzx9IsQ" name="payment_type" id="31055" label="payment_type" length="10" sourceType="NVARCHAR" talendType="id_String" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <initialValue xmi:id="_A9Dq5Cw4EfGG2Nzpzx9IsQ"/>
+      </feature>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>

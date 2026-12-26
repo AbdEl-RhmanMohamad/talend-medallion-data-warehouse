@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_lJRz8RYUEfG6iIHEq6ONIg" label="proj1" description="" language="java" technicalLabel="PROJ1" local="true" author="_lKLL0BYUEfG6iIHEq6ONIg" productVersion="Qlik Talend Cloud Enterprise Edition-8.0.1.20261217_0818-patch" type="DQ" itemsRelationVersion="1.3">
+    <migrationTask xmi:id="_lLASQBYUEfG6iIHEq6ONIg" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_lKLL0BYUEfG6iIHEq6ONIg" login="demo_user"/>
+</xmi:XMI>
