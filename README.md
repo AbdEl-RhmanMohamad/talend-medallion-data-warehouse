@@ -124,4 +124,4 @@ Copyright (c) 2026 Abdelrhman Ashraf Mohamad. All rights reserved. This is a por
 
 **Abdelrhman Mohamad** — Data Engineer | Qlik Talend Core Certified
 
-[GitHub Profile](https://github.com/AbdEl-RhmanMohamad) · [LinkedIn](https://www.linkedin.com/in/abdelrhmanmohamad) · [Tableau Public](https://public.tableau.com/app/profile/abdelrhman.mohamad)
+[LinkedIn](https://www.linkedin.com/in/abdelrhmanmohamad)
